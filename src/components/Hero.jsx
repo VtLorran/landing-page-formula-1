@@ -1,5 +1,5 @@
 import heroDesktop from "../assets/hero.svg";
-import heroMobile from "../assets/hero-mobile.svg";
+import heroMobile from "../assets/hero-mobile.png";
 
 function Hero() {
   return (
